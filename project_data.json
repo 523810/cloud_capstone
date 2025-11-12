@@ -1,0 +1,35 @@
+{
+  "main": {
+    "title": "AI 기반 여행 일정 자동 생성 앱(Calipler)",
+    "subject": "AI를 활용한 개인 맞춤형 여행 플래너",
+    "team": ["장영우", "이룡근", "신석환"]
+  },
+  "subject": {
+    "title": "작품 주제: AI 여행 플래너",
+    "goal": "복잡한 여행 계획 과정을 AI로 자동화하여 간단하게 계획을 생성하는 것",
+    "summary": "AI가 사용자의 요구에 맞춰 최적의 여행 일정을 생성해주는 모바일 앱"
+  },
+  "rationale": {
+    "problem": "기존 여행 앱들은 인원들이 따로 sns를 통해 공유하거나 해야하고 일정을 짜는데 많은 시간이 소요됨",
+    "necessity": "AI를 통해 시간과 노력을 줄여주는 자동화된 일정 계획 생성",
+    "value": "누구나 쉽게 맞춤형 여행 계획을 세울 수 있음"
+  },
+  "features": [
+    { "name": "AI 일정 생성", "desc": "주요 키워드(기간, 장소, 인원, 주의할 점) 체크할시 자동 일정 생성" },
+    { "name": "그룹", "desc": "소규모 인원 간 일정 공유 및 수정" },
+    { "name": "사용자 관리", "desc": "회원 정보 관리(가입, 탈퇴등)"}
+    
+  ],
+  "environment": {
+    "프론트엔드": "Flutter (App)",
+    "백엔드": "Node.js및 firebase",
+    "AI, API": "Open ai및 외부 api사용",
+    "database": "Firebase (Firestore, Cloud Functions)"
+    
+  },
+  "team": [
+    { "name": "장영우", "role": "백엔드 개발 (Node.js, Firebase 연동)" },
+    { "name": "이룡근", "role": "프론트엔드 개발 (Flutter, UI/UX)" },
+    { "name": "신석환", "role": "AI 파싱 부분 및 API 부분" }
+  ]
+}

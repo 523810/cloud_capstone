@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>핵심 기능</title>
+</head>
+<body>
+    <h1>핵심 기능</h1>
+    
+    <ul>
+        {% for item in features %}
+            <li>
+                <strong>{{ item.name }}:</strong> {{ item.desc }}
+            </li>
+        {% endfor %}
+    </ul>
+    
+    <a href="/">메인으로 돌아가기</a>
+</body>
+</html>

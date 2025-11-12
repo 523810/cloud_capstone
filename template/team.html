@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>팀 구성 및 역할</title>
+</head>
+<body>
+    <h1>팀 구성 및 역할</h1>
+    
+    <ul>
+        {% for member in team %}
+            <li>
+                <strong>{{ member.name }}:</strong> {{ member.role }}
+            </li>
+        {% endfor %}
+    </ul>
+    
+    <br>
+    <a href="/">메인으로 돌아가기</a>
+</body>
+</html>

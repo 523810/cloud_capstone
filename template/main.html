@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>메인 페이지</title>
+</head>
+<body>
+    <h1>{{ data.title }}</h1>
+    <p><b>주제:</b> {{ data.subject }}</p>
+    
+    <h3>팀원</h3>
+    <ul>
+        {% for member in data.team %}
+            <li>{{ member }}</li>
+        {% endfor %}
+    </ul>
+
+    <hr>
+    <h3>페이지 이동</h3>
+    <nav>
+        <a href="/subject">작품주제</a> |
+        <a href="/rationale">실용적 근거</a> |
+        <a href="/features">핵심기능</a> |
+        <a href="/environment">구현환경</a> |
+        <a href="/team">팀 구성</a>
+    </nav>
+</body>
+</html>
